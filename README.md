@@ -16,7 +16,15 @@
 ## Quickstart
 
 1. **Clone this repo**
-2. **Create a virtual environment** (recommended)
+   ```bash
+   git clone https://github.com/Muhammad-Usman55/Smart-Course-Material-Q-A-Bot.git
+   cd Smart-Course-Material-Q-A-Bot
+   ```
+2. **Create and activate a virtual environment** (recommended)
+   ```bash
+   python -m venv .venv
+   ```
+   On Windows use `.venv\Scripts\activate`; on macOS/Linux use `source .venv/bin/activate`.
 3. **Install dependencies:**
 	 ```bash
 	 pip install -r requirements.txt
@@ -88,10 +96,16 @@ streamlit run app.py --server.port 8502
 
 ---
 
+## How it works and data privacy
+
+The app loads supported documents, splits their text into chunks, generates Gemini embeddings, stores them in FAISS, retrieves relevant chunks, and passes context to a Gemini chat model through LangChain. Retrieved context can be incomplete, and generated answers may be inaccurate.
+
+Keep your API key in the local `.env` file (see [`.env.example`](.env.example)). Do not upload confidential documents without authorization: document content may be transmitted to the external model provider during embedding and answer generation.
+
 ## Credits
 - Built with [LangChain](https://github.com/langchain-ai/langchain), [Streamlit](https://streamlit.io/), and [Google Gemini](https://aistudio.google.com/).
 
 ---
 
 ## License
-MIT
+The original README states MIT, but no standalone LICENSE file is currently present. Confirm licensing with the maintainer before redistribution.
