@@ -59,6 +59,15 @@ streamlit run app.py --server.port 8502
 
 ---
 
+## Using the Q&A Bot
+
+1. Upload a PDF, DOCX or TXT file in the sidebar.
+2. Click **Process Document** and wait for successful processing before asking a question.
+3. Select an AI personality and enter a question in the chat.
+4. Expand **View Sources** immediately after an answer to compare the retrieved passages with the response.
+
+Processing another document or changing the personality clears the displayed chat history. The selected personality changes response style, not the reliability of the underlying evidence. Verify important claims against the original course material.
+
 ## Environment Variables
 
 | Variable                | Purpose                                      | Example Value                  |
